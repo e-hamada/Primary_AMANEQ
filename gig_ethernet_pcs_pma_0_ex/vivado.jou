@@ -1,0 +1,16 @@
+#-----------------------------------------------------------
+# Vivado v2023.1.1 (64-bit)
+# SW Build 3900603 on Fri Jun 16 19:30:25 MDT 2023
+# IP Build 3900379 on Sat Jun 17 05:28:05 MDT 2023
+# SharedData Build 3899622 on Fri Jun 16 03:34:24 MDT 2023
+# Start of session at: Tue Mar 31 14:08:58 2026
+# Process ID: 3172566
+# Current directory: /home/hamada/K_PRO/firmware/firmware_github20260327/dynamic/Primary_AMANEQ/gig_ethernet_pcs_pma_0_ex
+# Command line: vivado -notrace -source /home/hamada/K_PRO/firmware/firmware_github20260327/dynamic/Primary_AMANEQ/ip/gig_ethernet_pcs_pma_0_1/gig_ethernet_pcs_pma_0_ex.tcl
+# Log file: /home/hamada/K_PRO/firmware/firmware_github20260327/dynamic/Primary_AMANEQ/gig_ethernet_pcs_pma_0_ex/vivado.log
+# Journal file: /home/hamada/K_PRO/firmware/firmware_github20260327/dynamic/Primary_AMANEQ/gig_ethernet_pcs_pma_0_ex/vivado.jou
+# Running On: humberto.asic.kek.jp, OS: Linux, CPU Frequency: 3400.000 MHz, CPU Physical cores: 32, Host memory: 1081236 MB
+#-----------------------------------------------------------
+start_gui
+source /home/hamada/K_PRO/firmware/firmware_github20260327/dynamic/Primary_AMANEQ/ip/gig_ethernet_pcs_pma_0_1/gig_ethernet_pcs_pma_0_ex.tcl -notrace
+update_compile_order -fileset sources_1

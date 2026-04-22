@@ -1,0 +1,9 @@
+[submodule "hdl/mikumari"]
+	path = hdl/mikumari
+	url = https://github.com/kpro-j2/mikumari.git
+[submodule "hdl/laccp"]
+	path = hdl/laccp
+	url = https://github.com/kpro-j2/laccp.git
+[submodule "SiTCP_Netlist_for_Artix7"]
+	path = SiTCP_Netlist_for_Artix7
+	url = https://github.com/BeeBeansTechnologies/SiTCP_Netlist_for_Artix7.git
